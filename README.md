@@ -1,4 +1,6 @@
 # WalletConnect v2 Examples
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fweb-examples.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fweb-examples?ref=badge_shield)
+
 
 Catalogue of various wallet and dapp examples implementing WalletConnect's **SDKs and APIs**. Each example contains its own README with further instructions and explanations.
 
@@ -27,3 +29,7 @@ Catalogue of various wallet and dapp examples implementing WalletConnect's **SDK
 - [Chain Abstraction Demo](https://github.com/WalletConnect/web-examples/tree/main/advanced/dapps/chain-abstraction-demo)
 - [Smart Sessions Demo](https://github.com/WalletConnect/web-examples/tree/main/advanced/dapps/smart-sessions-demo)
 - [Chat Demo Agent](https://github.com/WalletConnect/web-examples/tree/main/advanced/dapps/chat-demo-agent)
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fweb-examples.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fweb-examples?ref=badge_large)
